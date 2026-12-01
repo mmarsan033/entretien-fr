@@ -4,7 +4,7 @@
 window.CONFIG = {
   // 1) URL de la aplicación web de Apps Script (termina en /exec).
   //    Mientras contenga "PEGA_AQUI" la página funciona en MODO PRUEBA (no envía nada).
-  SCRIPT_URL: "PEGA_AQUI_LA_URL_DE_APPS_SCRIPT",
+  SCRIPT_URL: "https://script.google.com/a/macros/g.educaand.es/s/AKfycbzvs6oQxhmZjQTvF-zlCRQeJ_gTTnnRNfYFHhcdMGvwNu04iVRNs7v6M2I5X13AjFMz/exec,
 
   // 2) Grupos que aparecerán en el desplegable.
   GROUPS: ["3º A", "3º B", "3º C", "3º D"],
