@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon entretien en français · 3º ESO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">🇫🇷 Mon entretien en français <small>3º ESO</small></div>
+  <button id="btn-dialog" class="ghost" type="button">🎧 Dialogue modèle</button>
+</header>
+<div id="banner-test" class="banner" hidden>⚠️ Mode test : tes réponses ne sont pas envoyées à la professeure.</div>
+
+<main>
+  <!-- ÉCRAN 1 : identification -->
+  <section id="screen-login" class="card">
+    <h1>Bonjour ! 👋</h1>
+    <p>Tu vas passer un petit <b>entretien personnel</b> en français : tu réponds à <b id="nq">24</b> questions avec ta voix.</p>
+    <div class="info small">
+      <b>Comment ça marche ?</b><br>
+      1. Écoute la question 🔊 &nbsp; 2. Appuie sur le micro 🎙️ et réponds &nbsp; 3. Réécoute, puis envoie ✅<br>
+      Tu peux écouter le <b>dialogue modèle</b> avant de commencer (bouton en haut).
+    </div>
+    <form id="form-login" autocomplete="off" novalidate>
+      <label for="in-name">Prénom et nom</label>
+      <input id="in-name" required maxlength="60" placeholder="Ex. : Lucas Moreno García">
+      <label for="in-group">Ton groupe</label>
+      <select id="in-group" required></select>
+      <label for="in-code">Code de la classe <span class="muted small">(donné par la professeure)</span></label>
+      <input id="in-code" required maxlength="30" autocapitalize="characters" placeholder="Ex. : FR3-ABCD">
+      <div id="login-err" class="err" hidden></div>
+      <div class="row end" style="margin-top:18px"><button class="primary" id="btn-start" type="submit">Commencer →</button></div>
+    </form>
+    <p class="small muted" style="margin-bottom:0">💡 Utilise Chrome ou Safari et autorise le microphone. Parle près du micro, dans un endroit calme.</p>
+  </section>
+
+  <!-- ÉCRAN 2 : questions -->
+  <section id="screen-quiz" hidden>
+    <div class="row" style="justify-content:space-between"><b id="who"></b><span class="muted small" id="prog-txt"></span></div>
+    <div class="bar" aria-hidden="true"><i id="prog"></i></div>
+    <div class="chips" id="chips" role="navigation" aria-label="Questions"></div>
+
+    <div class="card">
+      <span class="bloc" id="bloc"></span>
+      <div class="qtext" id="qtext" aria-live="polite"></div>
+      <div class="row">
+        <button class="secondary" id="btn-listen" type="button">🔊 Écouter la question</button>
+        <label class="small muted" style="margin:0;font-weight:500"><input id="chk-auto" type="checkbox" checked style="width:auto;vertical-align:middle"> lecture automatique</label>
+      </div>
+      <details class="hint"><summary>💡 Pour t'aider</summary><div id="hint"></div></details>
+    </div>
+
+    <div class="card">
+      <h2>Ta réponse</h2>
+      <div class="recwrap">
+        <button class="mic" id="btn-rec" type="button" aria-label="Enregistrer">🎙️</button>
+        <div class="timer" id="timer">0:00</div>
+        <div class="meter" aria-hidden="true"><i id="meter"></i></div>
+        <div class="small muted" id="rec-help">Appuie sur le micro pour commencer. Appuie encore pour arrêter.</div>
+      </div>
+      <div id="preview-box" hidden>
+        <audio id="preview" controls></audio>
+        <div class="row end" style="margin-top:12px">
+          <button class="secondary" id="btn-retry" type="button">↺ Recommencer</button>
+          <button class="good" id="btn-send" type="button">✅ Envoyer ma réponse</button>
+        </div>
+      </div>
+      <div id="status" role="status" aria-live="polite"></div>
+      <div id="model-box" class="model" hidden>
+        <b>Réponse modèle (Lucas)</b>
+        <div class="row" style="margin-top:6px">
+          <button class="secondary" id="btn-model" type="button">🔊 Écouter la réponse modèle</button>
+          <button class="secondary" id="btn-model-txt" type="button">👁️ Voir le texte</button>
+        </div>
+        <div class="txt" id="model-txt" hidden></div>
+        <div class="small muted" style="margin-top:6px">Ta réponse doit parler de <b>toi</b> : n'imite pas le modèle mot à mot.</div>
+      </div>
+    </div>
+
+    <div class="row" style="justify-content:space-between">
+      <button class="secondary" id="btn-prev" type="button">← Précédente</button>
+      <button class="primary" id="btn-next" type="button">Suivante →</button>
+    </div>
+  </section>
+
+  <!-- ÉCRAN 3 : fin -->
+  <section id="screen-end" class="card" hidden>
+    <h1>Bravo ! 🎉</h1>
+    <p id="end-txt"></p>
+    <div class="row"><button class="secondary" id="btn-back" type="button">← Revoir mes questions</button></div>
+    <p class="muted small">Tu peux fermer cette page. À bientôt ! 👋</p>
+  </section>
+</main>
+
+<dialog id="dlg">
+  <div class="dlg-h"><b>🎧 Dialogue modèle</b><button class="secondary" id="dlg-close" type="button">Fermer ✕</button></div>
+  <div class="dlg-b">
+    <p class="small muted">Écoute l'entretien complet entre la professeure (Madame) et Lucas, un élève modèle. Les voix sont synthétiques.</p>
+    <audio id="dlg-audio" controls preload="none" src="audio/dialogue_complet.mp3"></audio>
+    <div id="dlg-script"></div>
+  </div>
+</dialog>
+
+<audio id="player" preload="auto"></audio>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

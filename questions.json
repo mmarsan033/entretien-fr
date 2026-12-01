@@ -1,0 +1,258 @@
+[
+ {
+  "id": 1,
+  "bloc": "Saluer et se présenter",
+  "q": "Bonjour ! Comment tu t'appelles ?",
+  "m": "Bonjour madame ! Je m'appelle Lucas. Enchanté !",
+  "hint": "Bonjour… / Je m'appelle… / Enchanté(e) !",
+  "script": ""
+ },
+ {
+  "id": 2,
+  "bloc": "Saluer et se présenter",
+  "q": "Comment ça s'écrit ? Peux-tu épeler ton nom de famille ?",
+  "m": "Oui, bien sûr. Mon nom de famille est Moreno : M, O, R, E, N, O.",
+  "hint": "Mon nom de famille est… / Ça s'écrit… / l'alphabet (a, bé, cé, dé…)",
+  "script": ""
+ },
+ {
+  "id": 3,
+  "bloc": "Saluer et se présenter",
+  "q": "Quel âge as-tu ?",
+  "m": "J'ai quatorze ans.",
+  "hint": "J'ai … ans.",
+  "script": ""
+ },
+ {
+  "id": 4,
+  "bloc": "Saluer et se présenter",
+  "q": "Quelle est ta date de naissance ?",
+  "m": "Je suis né le douze mars deux mille douze.",
+  "hint": "Je suis né(e) le + jour + mois + année (le 12 mars 2012).",
+  "script": ""
+ },
+ {
+  "id": 5,
+  "bloc": "Saluer et se présenter",
+  "q": "Tu es de quelle nationalité ? D'où viens-tu ?",
+  "m": "Je suis espagnol. Je viens de Málaga, en Andalousie.",
+  "hint": "Je suis espagnol(e) / Je viens de… / en Andalousie",
+  "script": ""
+ },
+ {
+  "id": 6,
+  "bloc": "Où j'habite",
+  "q": "Où habites-tu ?",
+  "m": "J'habite à Málaga, dans le sud de l'Espagne. J'habite dans un appartement près du centre-ville.",
+  "hint": "J'habite à… / dans un appartement / dans une maison / près de…",
+  "script": ""
+ },
+ {
+  "id": 7,
+  "bloc": "Où j'habite",
+  "q": "Comment est ton appartement ou ta maison ? Il y a combien de pièces ?",
+  "m": "Mon appartement est grand et lumineux. Il y a un salon, une cuisine, trois chambres et deux salles de bains. Ma chambre est petite mais confortable.",
+  "hint": "Il y a… / un salon, une cuisine, une chambre… / grand(e), petit(e), confortable",
+  "script": ""
+ },
+ {
+  "id": 8,
+  "bloc": "Ma famille et mon animal",
+  "q": "Combien de personnes y a-t-il dans ta famille ? Tu as des frères et sœurs ?",
+  "m": "Nous sommes quatre dans ma famille : mes parents, ma sœur et moi. J'ai une sœur qui s'appelle Marta. Elle a dix ans.",
+  "hint": "Nous sommes… / J'ai un frère / une sœur / Je suis fils unique, fille unique",
+  "script": ""
+ },
+ {
+  "id": 9,
+  "bloc": "Ma famille et mon animal",
+  "q": "Parle-moi de ta famille. Comment sont tes parents ?",
+  "m": "Mon père s'appelle Javier et il est ingénieur. Ma mère s'appelle Carmen et elle est professeure. Ils sont sympathiques et très généreux. Je m'entends bien avec eux.",
+  "hint": "Mon père / Ma mère s'appelle… / Il est… Elle est… (métier, caractère)",
+  "script": ""
+ },
+ {
+  "id": 10,
+  "bloc": "Ma famille et mon animal",
+  "q": "Est-ce que tu as un animal de compagnie ?",
+  "m": "Oui, j'ai un chien. Il s'appelle Max. Il est marron, grand et très joueur. Je le promène tous les jours après les cours.",
+  "hint": "J'ai un chien / un chat… / Il s'appelle… / Je n'ai pas d'animal parce que…",
+  "script": ""
+ },
+ {
+  "id": 11,
+  "bloc": "Mes études",
+  "q": "Tu es en quelle classe ? Comment s'appelle ton collège ?",
+  "m": "Je suis en troisième de l'ESO, à l'institut Al-Ándalus. Nous sommes vingt-cinq élèves dans ma classe.",
+  "hint": "Je suis en troisième… / Mon institut s'appelle… / Nous sommes… élèves",
+  "script": ""
+ },
+ {
+  "id": 12,
+  "bloc": "Mes études",
+  "q": "Quelles matières étudies-tu cette année ?",
+  "m": "J'étudie les mathématiques, l'histoire-géographie, la physique-chimie, l'anglais, le français, l'éducation physique et la technologie. Il y a aussi les arts plastiques.",
+  "hint": "J'étudie… / les mathématiques, l'histoire, les sciences, l'anglais…",
+  "script": ""
+ },
+ {
+  "id": 13,
+  "bloc": "Mes études",
+  "q": "Quelle est ta matière préférée ? Pourquoi ?",
+  "m": "Ma matière préférée est l'éducation physique, parce que j'adore le sport. Je n'aime pas beaucoup les mathématiques parce que c'est difficile pour moi.",
+  "hint": "Ma matière préférée est… parce que… / Je n'aime pas… / J'adore…",
+  "script": ""
+ },
+ {
+  "id": 14,
+  "bloc": "Mes études",
+  "q": "Comment est ta journée au collège ? À quelle heure commencent les cours ?",
+  "m": "Les cours commencent à huit heures et quart et finissent à trois heures. Je prends le bus pour aller à l'institut. À onze heures, nous avons la récréation et je mange un sandwich avec mes amis.",
+  "hint": "Les cours commencent à… / Je prends le bus / Je mange… / avec mes amis",
+  "script": ""
+ },
+ {
+  "id": 15,
+  "bloc": "Mes études",
+  "q": "Pourquoi étudies-tu le français ? Qu'est-ce que tu aimes dans le cours de français ?",
+  "m": "J'étudie le français parce que c'est une langue importante et très belle. J'aime les chansons et les jeux en classe. Mon professeur est sympa.",
+  "hint": "J'étudie le français parce que… / J'aime… / Mon professeur est…",
+  "script": ""
+ },
+ {
+  "id": 16,
+  "bloc": "Mes goûts et mes loisirs",
+  "q": "Qu'est-ce que tu aimes faire pendant ton temps libre ?",
+  "m": "Pendant mon temps libre, j'aime écouter de la musique, jouer aux jeux vidéo et sortir avec mes amis. Je déteste ranger ma chambre !",
+  "hint": "J'aime / J'adore / Je déteste + infinitif / jouer à… / sortir avec…",
+  "script": ""
+ },
+ {
+  "id": 17,
+  "bloc": "Mes goûts et mes loisirs",
+  "q": "Est-ce que tu fais du sport ? Quel sport pratiques-tu ?",
+  "m": "Oui, je fais du football dans un club deux fois par semaine. Je joue comme défenseur et le dimanche nous avons un match. J'aime aussi la natation en été.",
+  "hint": "Je fais du / de la / de l'… / Je joue au… / une fois par semaine",
+  "script": ""
+ },
+ {
+  "id": 18,
+  "bloc": "Mes goûts et mes loisirs",
+  "q": "Quelle musique est-ce que tu écoutes ? Quel est ton chanteur ou ton groupe préféré ?",
+  "m": "J'écoute de la pop et du rap. Mon groupe préféré est un groupe espagnol de rock. J'écoute de la musique avec mon téléphone dans le bus.",
+  "hint": "J'écoute du / de la… / Mon chanteur, mon groupe préféré est…",
+  "script": ""
+ },
+ {
+  "id": 19,
+  "bloc": "Mes goûts et mes loisirs",
+  "q": "Quel est ton plat préféré ? Qu'est-ce que tu n'aimes pas manger ?",
+  "m": "Mon plat préféré, c'est la paella de ma grand-mère. Je n'aime pas les légumes verts, surtout les épinards.",
+  "hint": "Mon plat préféré est… / Je n'aime pas… / Je ne mange jamais de…",
+  "script": ""
+ },
+ {
+  "id": 20,
+  "bloc": "Mes goûts et mes loisirs",
+  "q": "Qu'est-ce que tu fais le week-end ?",
+  "m": "Le samedi matin, je dors beaucoup. L'après-midi, je retrouve mes amis au centre commercial. Le dimanche, je déjeune en famille et je fais mes devoirs.",
+  "hint": "Le samedi / Le dimanche, je… / le matin, l'après-midi, le soir / puis, ensuite",
+  "script": ""
+ },
+ {
+  "id": 21,
+  "bloc": "Moi et mes projets",
+  "q": "Décris-toi : comment es-tu physiquement et quel est ton caractère ?",
+  "m": "Je suis grand et mince. J'ai les cheveux courts et noirs et les yeux marron. Je suis sportif, drôle et un peu timide.",
+  "hint": "Je suis… / J'ai les cheveux… et les yeux… / Je suis (caractère)",
+  "script": ""
+ },
+ {
+  "id": 22,
+  "bloc": "Moi et mes projets",
+  "q": "Qu'est-ce que tu vas faire cet été ?",
+  "m": "Cet été, je vais aller à la plage avec ma famille. Nous allons aussi visiter ma tante à Grenade. Je vais faire un stage de football en juillet.",
+  "hint": "Cet été, je vais + infinitif / avec ma famille / en juillet, en août",
+  "script": ""
+ },
+ {
+  "id": 23,
+  "bloc": "Langues et cultures",
+  "q": "Quelles langues parles-tu ou comprends-tu ? Est-ce qu'il y a des mots français qui ressemblent à des mots espagnols ?",
+  "m": "Je parle espagnol et un peu anglais, et j'apprends le français. Il y a beaucoup de mots qui se ressemblent : par exemple « la famille » et « la familia », ou « la musique » et « la música ». Mais la prononciation est très différente !",
+  "hint": "Je parle… / Je comprends… / En espagnol on dit… et en français on dit… / ça ressemble à… mais…",
+  "script": ""
+ },
+ {
+  "id": 24,
+  "bloc": "Langues et cultures",
+  "q": "Comment est-ce que tu apprends le français ? Qu'est-ce que tu fais pour progresser ?",
+  "m": "J'apprends le français avec les exercices du cours et avec des applications sur mon téléphone. J'écoute des chansons françaises et je regarde des vidéos avec des sous-titres. Quand je ne connais pas un mot, je cherche dans le dictionnaire ou je demande à ma professeure.",
+  "hint": "J'apprends avec… / J'écoute… / Je regarde… / Je cherche dans le dictionnaire / Je répète…",
+  "script": ""
+ },
+ {
+  "id": 25,
+  "bloc": "Langues et cultures",
+  "q": "Imagine : un élève français arrive dans ta classe. Qu'est-ce que tu fais pour bien l'accueillir ?",
+  "m": "Je me présente et je lui dis bonjour avec un grand sourire. Je lui montre l'institut et je l'invite à manger avec mes amis. Je lui explique nos habitudes et je l'écoute avec respect, parce que nous sommes tous différents.",
+  "hint": "Je lui dis bonjour… / Je lui montre… / Je l'invite à… / avec respect, avec un sourire / Nous sommes différents mais…",
+  "script": ""
+ },
+ {
+  "id": 26,
+  "bloc": "Langues et cultures",
+  "q": "Que connais-tu de la France ou d'un autre pays francophone ? Qu'est-ce que tu voudrais découvrir ?",
+  "m": "Je connais Paris, la tour Eiffel et le fromage ! Je sais aussi qu'on parle français au Canada, au Maroc et en Belgique. J'aimerais découvrir la cuisine française et visiter le Louvre, parce que j'adore l'art.",
+  "hint": "Je connais… / On parle français en / au / aux… / J'aimerais visiter, découvrir… / la cuisine, la musique, l'art",
+  "script": ""
+ },
+ {
+  "id": 27,
+  "bloc": "Langues et cultures",
+  "q": "Compare une fête de ton pays avec une fête française. Qu'est-ce qui est pareil ? Qu'est-ce qui est différent ?",
+  "m": "En Espagne, nous fêtons la Semaine sainte et la Feria. En France, on fête le quatorze juillet avec un défilé et des feux d'artifice. C'est pareil parce que ce sont des fêtes en famille et dans la rue. C'est différent parce que la Feria est une fête régionale et le quatorze juillet est la fête nationale.",
+  "hint": "En Espagne, nous fêtons… / En France, on fête… / C'est pareil… / C'est différent… / mais, par contre",
+  "script": ""
+ },
+ {
+  "id": 28,
+  "bloc": "Je comprends",
+  "q": "Écoute le message de Léa. De quoi parle-t-elle ? Quel âge a-t-elle, où habite-t-elle et comment s'appelle son chat ?",
+  "m": "Léa se présente : elle parle d'elle, de sa famille et de ses loisirs. Elle a treize ans et elle habite à Lyon avec ses parents. Son chat s'appelle Pixel.",
+  "hint": "Léa parle de… / Elle a… ans / Elle habite à… / Son chat s'appelle…",
+  "script": "Léa : « Salut ! Je m'appelle Léa, j'ai treize ans et j'habite à Lyon avec mes parents et mon chat Pixel. Le week-end, j'adore aller au cinéma avec mes amies. Et toi, qu'est-ce que tu fais le week-end ? »"
+ },
+ {
+  "id": 29,
+  "bloc": "Je comprends",
+  "q": "Écoute encore le message de Léa. Parle-t-elle de manière formelle ou familière ? Pourquoi pose-t-elle une question à la fin ? Que penses-tu de son message ?",
+  "m": "Léa parle de manière familière : elle dit « salut » et elle utilise « tu ». À la fin, elle pose une question parce qu'elle veut continuer la conversation et devenir mon amie. Je pense que son message est sympa et très clair.",
+  "hint": "formelle / familière / Elle dit « salut » / Elle pose une question parce que… / Je pense que…",
+  "script": "Léa : « Salut ! Je m'appelle Léa, j'ai treize ans et j'habite à Lyon avec mes parents et mon chat Pixel. Le week-end, j'adore aller au cinéma avec mes amies. Et toi, qu'est-ce que tu fais le week-end ? »"
+ },
+ {
+  "id": 30,
+  "bloc": "Je comprends",
+  "q": "Écoute bien : la professeure parle vite et il y a des mots difficiles ! Que fais-tu pour comprendre ? Réponds à sa question.",
+  "m": "Excusez-moi, madame, je n'ai pas compris. Pouvez-vous répéter plus lentement, s'il vous plaît ? Je pense que vous parlez de sport. Je fais du football, c'est un sport collectif, deux fois par semaine.",
+  "hint": "Excusez-moi, je n'ai pas compris. / Pouvez-vous répéter, s'il vous plaît ? / plus lentement / Je pense que vous parlez de…",
+  "script": "Madame : « Dis donc, est-ce que tu pratiques plutôt un sport collectif ou individuel, et quelle est ta fréquence d'entraînement hebdomadaire ? »"
+ },
+ {
+  "id": 31,
+  "bloc": "Pour finir",
+  "q": "Et maintenant, as-tu une question pour moi ?",
+  "m": "Oui, madame. Est-ce que vous habitez à Málaga aussi ? Et quelle est votre matière préférée ?",
+  "hint": "Est-ce que vous… ? / Quel est votre… ? / Et vous ? (vouvoiement)",
+  "script": ""
+ },
+ {
+  "id": 32,
+  "bloc": "Pour finir",
+  "q": "Merci beaucoup pour cet entretien. Au revoir !",
+  "m": "Merci à vous, madame ! Au revoir et bonne journée !",
+  "hint": "Merci / Au revoir / Bonne journée / À bientôt",
+  "script": ""
+ }
+]
