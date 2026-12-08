@@ -5,7 +5,9 @@ window.CONFIG = {
   // 1) URL de la aplicación web de Apps Script (termina en /exec).
   //    Debe empezar por https://script.google.com/ y terminar en /exec.
   //    Si no es válida, la página NO deja empezar a los alumnos (muestra un aviso en rojo).
-  SCRIPT_URL: "https://script.google.com/macros/s/AKfycbz5QgIkpohScWrAVcM0wlIVP4i-7fbAC5j9AmYouu10yiwSfCgzpsnEEeDxfBJwkoZbAg/exec"  // 2) Grupos que aparecerán en el desplegable.
+  SCRIPT_URL: "PEGA_AQUI_LA_URL_DE_APPS_SCRIPT",
+
+  // 2) Grupos que aparecerán en el desplegable.
   GROUPS: ["3º A", "3º B", "3º C", "3º D"],
 
   // 3) Duración máxima de cada grabación (segundos).
