@@ -6,7 +6,8 @@
     { SCRIPT_URL: "", GROUPS: ["3º A", "3º B", "3º C", "3º D"], MAX_SECONDS: 90, MIN_SECONDS: 2, SHOW_MODEL_AFTER_SEND: true, ONLY_QUESTIONS: [] },
     window.CONFIG || {}
   );
-  const TEST_MODE = !/^https:\/\/script\.google\.com\//.test(CFG.SCRIPT_URL);
+  const URL_OK = /^https:\/\/script\.google\.com\/.+\/exec$/.test(String(CFG.SCRIPT_URL || "").trim());
+  const TEST_MODE = !URL_OK && /[?&]demo=1/.test(location.search);   // solo con ?demo=1; nunca por defecto
   const LS_KEY = "fr3eso-entretien-v1";
   const $ = (s) => document.querySelector(s);
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -96,7 +97,7 @@
       save(); enterQuiz();
     } catch (e) {
       fail(ERR[e.message] || (navigator.onLine ? ERR.server : "Pas de connexion Internet."));
-    } finally { $("#btn-start").disabled = false; $("#btn-start").textContent = "Commencer →"; }
+    } finally { $("#btn-start").disabled = !URL_OK && !TEST_MODE; $("#btn-start").textContent = "Commencer →"; }
     function fail(m) { err.textContent = m; err.hidden = false; }
   }
 
@@ -336,6 +337,7 @@
   /* ---------- arranque ---------- */
   async function init() {
     show("#banner-test", TEST_MODE);
+    if (!URL_OK && !TEST_MODE) { $("#login-err").textContent = "⚠️ Activité non configurée : la professeure doit renseigner SCRIPT_URL dans config.js."; show("#login-err", true); $("#btn-start").disabled = true; }
     try {
       S.Q = await (await fetch("questions.json", { cache: "no-cache" })).json();
       if (CFG.ONLY_QUESTIONS && CFG.ONLY_QUESTIONS.length) S.Q = S.Q.filter((q) => CFG.ONLY_QUESTIONS.includes(q.id));
